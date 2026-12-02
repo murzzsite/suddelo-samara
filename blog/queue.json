@@ -1,15 +1,15 @@
 {
   "site": "https://advokat-ugolovny63.ru",
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "vyzvali-k-sledovatelyu",
       "title": "Вызвали к следователю: что делать, как вести себя на допросе и нужен ли адвокат",
+      "url": "https://advokat-ugolovny63.ru/blog/vyzvali-k-sledovatelyu/",
       "date": "2026-12-02"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "vidy-mer-presecheniya",
       "title": "Виды мер пресечения по УПК РФ: чем отличаются и как суд выбирает",
