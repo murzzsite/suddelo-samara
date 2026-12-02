@@ -198,6 +198,16 @@ ul{list-style:none}
 @media (max-width:380px){
   .logo__suffix{display:none}
 }
+@media (max-width:560px){
+  .header__inner{gap:12px}
+  .logo{font-size:18px}
+  .logo__suffix{display:none}
+  .header__actions{gap:10px}
+  .header__actions .btn{padding:9px 14px;font-size:13.5px}
+}
+@media (max-width:420px){
+  .header__actions .btn{display:none}
+}
 
 /* SEO PAGES */
 .breadcrumbs{padding:22px 0 0;font-size:13.5px;color:var(--ink-soft)}
