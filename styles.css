@@ -113,6 +113,15 @@ ul{list-style:none}
 .step h3{font-size:15.5px;margin-bottom:6px}
 .step p{color:var(--ink-soft);font-size:13.5px}
 
+/* REVIEW */
+.review{background:var(--paper)}
+.review__card{max-width:800px;background:var(--cream);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:var(--radius);padding:30px;margin-top:20px}
+.review__card blockquote p{font-size:16px;margin-bottom:14px}
+.review__card figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;border-top:1px solid var(--line);padding-top:16px;margin-top:6px;font-size:14px;color:var(--ink-soft)}
+.review__card figcaption a{color:var(--gold-dark);text-decoration:underline;font-weight:600}
+.review__note{max-width:800px;margin-top:14px;font-size:13px;color:var(--ink-soft)}
+@media (max-width:560px){.review__card{padding:22px 18px}}
+
 /* FAQ */
 .faq__list{max-width:800px}
 .faq__item{border-bottom:1px solid var(--line);padding:20px 0}
