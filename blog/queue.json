@@ -1,18 +1,15 @@
 {
   "site": "https://advokat-ugolovny63.ru",
   "updated": "2026-12-15",
-  "awaiting": [
-    {
-      "slug": "obzhalovanie-prigovora-sroki-i-poryadok",
-      "path": "articles/obzhalovanie-prigovora-sroki-i-poryadok.md",
-      "title": "Обжалование приговора по уголовному делу: апелляция и кассация",
-      "description": "Обжалование приговора по уголовному делу: срок апелляции 15 суток, что написать в жалобе, чем отличается кассация и когда подключать адвоката.",
-      "reading_time": "3 мин чтения",
-      "preview_url": "https://advokat-ugolovny63.ru/blog/preview/675c110271db/obzhalovanie-prigovora-sroki-i-poryadok/"
-    }
-  ],
+  "awaiting": [],
   "scheduled": [],
   "published": [
+    {
+      "slug": "obzhalovanie-prigovora-sroki-i-poryadok",
+      "title": "Обжалование приговора по уголовному делу: апелляция и кассация",
+      "url": "https://advokat-ugolovny63.ru/blog/obzhalovanie-prigovora-sroki-i-poryadok/",
+      "date": "2026-12-15"
+    },
     {
       "slug": "vyzvali-k-sledovatelyu",
       "title": "Вызвали к следователю: что делать, как вести себя на допросе и нужен ли адвокат",
