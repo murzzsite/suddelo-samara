@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=lead-topic">
 <link rel="stylesheet" href="blog/blog.css">
 <link rel="alternate" type="application/rss+xml" title="Блог" href="feed.xml">
 <link rel="stylesheet" href="blog/blog.css">
@@ -317,8 +317,18 @@
             <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required>
           </div>
           <div class="form__row">
-            <label>Кратко опишите ситуацию</label>
-            <textarea name="comment" rows="3" placeholder="Стадия дела, статья, кто участник — по желанию"></textarea>
+            <label for="leadTopic">Тема консультации</label>
+            <select id="leadTopic" name="topic" required>
+              <option value="" selected disabled>Выберите тему</option>
+              <option>Защита по уголовному делу</option>
+              <option>Военное право</option>
+              <option>Другой вопрос к адвокату</option>
+            </select>
+          </div>
+          <div class="form__row">
+            <label for="leadComment">Коротко о вопросе (необязательно)</label>
+            <textarea id="leadComment" name="comment" rows="3" placeholder="Например, нужна консультация перед беседой со следователем" aria-describedby="leadCommentHint"></textarea>
+            <small id="leadCommentHint">Подробности можно рассказать адвокату лично. Не указывайте данные документов в форме.</small>
           </div>
           <label class="form__consent">
             <input type="checkbox" name="consent" required>
