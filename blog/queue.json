@@ -1,18 +1,15 @@
 {
   "site": "https://advokat-ugolovny63.ru",
   "updated": "2026-12-26",
-  "awaiting": [
-    {
-      "slug": "zvonok-advokatu-chto-podgotovit",
-      "path": "articles/zvonok-advokatu-chto-podgotovit.md",
-      "title": "Первый звонок адвокату: что подготовить для разговора",
-      "description": "Короткий список для первого звонка адвокату по уголовному делу: как описать ситуацию, какие даты назвать и о чём спросить перед встречей.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://advokat-ugolovny63.ru/blog/preview/aee0fe1ed087/zvonok-advokatu-chto-podgotovit/"
-    }
-  ],
+  "awaiting": [],
   "scheduled": [],
   "published": [
+    {
+      "slug": "zvonok-advokatu-chto-podgotovit",
+      "title": "Первый звонок адвокату: что подготовить для разговора",
+      "url": "https://advokat-ugolovny63.ru/blog/zvonok-advokatu-chto-podgotovit/",
+      "date": "2026-12-26"
+    },
     {
       "slug": "obzhalovanie-prigovora-sroki-i-poryadok",
       "title": "Обжалование приговора по уголовному делу: апелляция и кассация",
