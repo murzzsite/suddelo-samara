@@ -177,6 +177,17 @@ ul{list-style:none}
 .reveal.is-visible{opacity:1;transform:none}
 
 /* BREAKPOINTS */
+@media (min-width:1101px){
+  .header__inner{gap:16px}
+  .header .logo{font-size:18px;line-height:1.25;min-width:0;flex-shrink:1}
+  .header .nav{gap:14px}
+  .header .nav a{font-size:14px}
+  .header__actions{gap:12px}
+  .header__actions .btn{padding-inline:19px}
+}
+@media (min-width:1101px) and (max-width:1180px){
+  .header .logo__suffix{display:none}
+}
 @media (max-width:1180px){
   .nav{gap:16px}
   .nav a{font-size:13.5px}
