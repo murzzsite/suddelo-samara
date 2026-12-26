@@ -136,6 +136,7 @@ ul{list-style:none}
 .form{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:40px;box-shadow:var(--shadow)}
 .form h2{font-size:25px;margin-bottom:10px}
 .form__lead{color:var(--ink-soft);margin-bottom:26px}
+.form__status:not(:empty){margin:12px 0 0;color:var(--ink-soft);line-height:1.45}
 .form__row{margin-bottom:18px}
 .form__row label{display:block;font-weight:700;font-size:14px;margin-bottom:6px;color:var(--navy)}
 .form__row input,.form__row textarea{width:100%;padding:13px 16px;border:1.5px solid var(--line);border-radius:8px;font-family:inherit;font-size:15px;background:var(--cream);resize:vertical}

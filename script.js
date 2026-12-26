@@ -74,9 +74,12 @@
 
   // ===== FORM SUBMIT → CLOUDFLARE WORKER → TELEGRAM =====
   const form = document.getElementById('leadForm');
+  const leadStatus = document.getElementById('leadStatus');
+  let pendingSubmission;
   form?.addEventListener('submit', async e => {
     e.preventDefault();
     const btn = form.querySelector('button[type="submit"]');
+    if (btn.disabled) return;
     const orig = btn.textContent;
 
     const fd = new FormData(form);
@@ -90,8 +93,21 @@
       return;
     }
 
+    const formContents = JSON.stringify(payload);
+    if (pendingSubmission?.contents !== formContents) {
+      const code = Array.from(crypto.getRandomValues(new Uint8Array(6)), byte =>
+        byte.toString(16).padStart(2, '0')
+      ).join('').toUpperCase();
+      pendingSubmission = { contents: formContents, code: 'SD-' + code };
+    }
+    payload['Код заявки'] = pendingSubmission.code;
+    payload['Канал отправки'] = window.location.pathname.endsWith('/kredit.html')
+      ? 'Форма на странице о кредите'
+      : 'Форма записи на сайте';
+
     btn.disabled = true;
     btn.textContent = 'Отправляем...';
+    if (leadStatus) leadStatus.textContent = '';
 
     try {
       const resp = await fetch(LEAD_ENDPOINT, {
@@ -99,13 +115,16 @@
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload),
       });
-      if (!resp.ok) throw new Error('HTTP ' + resp.status);
+      if (!resp.ok || !(await resp.json()).ok) throw new Error('Ответ сервиса: ' + resp.status);
       btn.textContent = 'Заявка отправлена ✓';
+      if (leadStatus) leadStatus.textContent = 'Заявка отправлена. Код: ' + pendingSubmission.code;
+      pendingSubmission = undefined;
       try { if (YM_ID && window.ym) window.ym(YM_ID, 'reachGoal', 'lead'); } catch (_) {}
       form.reset();
     } catch (err) {
       console.error(err);
       btn.textContent = 'Ошибка, попробуйте ещё раз';
+      if (leadStatus) leadStatus.textContent = 'Отправка не подтверждена. Попробуйте ещё раз.';
     } finally {
       setTimeout(() => { btn.textContent = orig; btn.disabled = false; }, 3000);
     }
