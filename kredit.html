@@ -20,7 +20,15 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<style>@media (max-width:480px){.header .logo{font-size:14px;line-height:1.25;min-width:0;flex:1 1 0}.header__actions{flex-shrink:0}}</style>
+<style>
+  .header .logo{line-height:1.25;min-width:0;flex-shrink:1}
+  .header .logo__suffix{white-space:nowrap}
+  @media (min-width:1101px) and (max-width:1260px){
+    .header__inner{gap:16px}
+    .header .logo__suffix{display:none}
+  }
+  @media (max-width:480px){.header .logo{font-size:14px;flex:1 1 0}}
+</style>
 </head>
 <body>
 
