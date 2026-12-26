@@ -4,7 +4,7 @@ description: "Короткий список для первого звонка �
 slug: zvonok-advokatu-chto-podgotovit
 h1: "Первый звонок адвокату: что подготовить для разговора"
 category: "Подготовка к консультации"
-status: draft
+status: approved
 notified: true
 ---
 
